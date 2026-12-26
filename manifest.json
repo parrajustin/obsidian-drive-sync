@@ -1,7 +1,7 @@
 {
 	"id": "obsidian-firebase-sync",
 	"name": "Firebase Sync",
-	"version": "v4.6.1",
+	"version": "v4.7.0",
 	"description": "Syncs Obsidian vaults through Firebase, merging concurrent edits (CRDT).",
 	"minAppVersion": "1.11.4",
 	"author": "Justin Parra",
